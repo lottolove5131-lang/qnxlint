@@ -1,0 +1,8 @@
+# IFS buildfile with the boot lines left out
+[virtual=aarch64le,raw] .bootstrap = {
+    PATH=/proc/boot:/bin
+}
+[+script] .script = {
+    display_msg Welcome
+}
+/bin/ksh

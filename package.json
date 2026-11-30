@@ -1,0 +1,9 @@
+{
+  "name": "qnxlint",
+  "version": "0.1.0",
+  "description": "Static checker for real-time hazards in QNX Neutrino 8.0 C/C++ code and IFS buildfiles",
+  "type": "module",
+  "bin": { "qnxlint": "src/cli.js" },
+  "scripts": { "test": "node --test tests/rules.test.js", "demo": "node src/cli.js examples/" },
+  "license": "MIT"
+}
